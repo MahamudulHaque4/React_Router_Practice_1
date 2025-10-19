@@ -1,0 +1,10 @@
+.root-main{
+    display : flex;
+    gap: 20px;
+}
+
+nav a.active{
+    font-weight: 600;
+    color: white;
+    /* text-decoration: underline; */
+}
